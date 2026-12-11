@@ -87,3 +87,10 @@ mark { background: #ffe08a; padding: 0 0.2rem; }
 .draft {
   background: #ffe08a; border-radius: 12px; padding: 0.75rem 1rem; font-weight: 700; margin: 1rem 0;
 }
+
+/* Tool pages */
+.crumbs { font-size: 0.95rem; margin: 1.5rem 0 0; color: #5a6680; }
+.tool-page h1 { margin-top: 0.5rem; }
+.lead { font-size: 1.2rem; }
+ul.tool-links { padding-left: 1.2rem; }
+ul.tools a strong { color: var(--navy); }
