@@ -16,8 +16,8 @@
   --apricot: #e8a14b;
   --coral: #db776c;
   --blue: #83acd4;
-  --navy: #354563;
-  --ink: #26324a;
+  --navy: #1e2f47;
+  --ink: #1e2f47;
   --card: #ffffff;
 }
 
@@ -57,7 +57,7 @@ h2 { color: var(--navy); font-size: 1.5rem; margin: 2.25rem 0 0.5rem; }
   border-radius: 18px;
   padding: 1.25rem 1.5rem;
   margin: 1rem 0;
-  box-shadow: 0 2px 10px rgba(53, 69, 99, 0.07);
+  box-shadow: 0 2px 10px rgba(30, 47, 71, 0.07);
 }
 
 ul.tools { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
@@ -77,7 +77,7 @@ ul.tools li:nth-child(4)::before { background: var(--navy); border-radius: 3px; 
 
 footer {
   margin-top: 3rem; padding: 1.5rem 0 2.5rem; font-size: 0.95rem;
-  border-top: 2px solid rgba(53, 69, 99, 0.12);
+  border-top: 2px solid rgba(30, 47, 71, 0.12);
 }
 footer p { margin: 0.3rem 0; }
 
